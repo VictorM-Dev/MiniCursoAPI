@@ -1,0 +1,7 @@
+{
+  "name": "Oficina",
+  "build": {
+    "dockerfile": "dockerfile"
+  },
+  "remoteUser": "node"
+}

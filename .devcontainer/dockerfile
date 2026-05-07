@@ -1,0 +1,5 @@
+FROM node:alpine
+
+WORKDIR /workspace/app
+
+CMD ["sleep", "infinity"]
